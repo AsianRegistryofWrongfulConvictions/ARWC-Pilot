@@ -393,7 +393,7 @@ const SITE = {
   contactEmail: "ophelia.y.zhang@gmail.com",
   baseUrl: "",                   // e.g. "https://www.your-domain.org"
   releaseLabel: "Pilot preview",
-  updated: "21 October 2026",
+  updated: "3 December 2026",
   codebook: "v1.0",
   paperDoi: "10.1016/j.fsisyn.2026.100726"
 };
@@ -670,104 +670,126 @@ const RECORDS = [
   {
     id: "ARWC-CHN-001",
     status: "Verified record",
-    updated: "16 September 2026",
+    updated: "17 November 2026",
     name: "Nie Shubin",
     local: { text: "聂树斌", lang: "zh-Hans" },
     jur: "JUR-CHN-01", jurisdiction: "China", place: "Hebei Province",
-    offense: "Intentional murder and rape",
+    offense: "Intentional homicide and rape",
     offenseLocal: "故意杀人、强奸妇女",
     offenseCats: ["Homicide", "Sexual offense"],
     gender: "Male",
     ageAtConviction: "20",
     sentence: "Death (executed 27 April 1995)",
     yearsLost: "0.6, in custody before execution",
-    yearsLostNote: "Counted from his arrest on 23 September 1994 to his execution on 27 April 1995 (217 days). Years lost measures time in custody; the execution is recorded separately.",
+    yearsLostNote: "Counted from 23 September 1994, when he was taken into custody, to his execution on 27 April 1995. Years lost measures time in custody; the execution is recorded separately.",
     convicted: 1995,
     finalDate: "25 April 1995",
     actions: [
-      { cat: "A", year: 2016, date: "2 December 2016", title: "Retrial acquittal",
+      { cat: "A", year: 2016, date: "30 November 2016", title: "Retrial acquittal",
         short: "The Supreme People's Court acquits him on retrial.",
-        body: "The Supreme People's Court retried the case, quashed the original judgments and acquitted Nie Shubin of all charges.",
+        body: "The Supreme People's Court's Second Circuit Tribunal retried the case, quashed the first- and second-instance judgments and acquitted Nie Shubin. The judgment is dated 30 November 2016 and was pronounced on 2 December 2016.",
         fields: [["Action type", "Retrial acquittal"],
-                 ["Document", "Retrial criminal judgment, (2016)最高法刑再3号"],
-                 ["Issued by", "Supreme People's Court, Second Circuit Court"],
-                 ["Date", "2 December 2016"],
-                 ["Local route", "再审 (retrial) under 审判监督程序 (trial supervision procedure)"],
-                 ["Basis stated", "Insufficiency of the original evidence"]] },
-      { cat: "B", year: 2017, date: "March 2017", title: "State compensation decision",
+                 ["Document", "Criminal retrial judgment, (2016)最高法刑再3号"],
+                 ["Issued by", "Supreme People's Court, Second Circuit Tribunal"],
+                 ["Date", "30 November 2016 (judgment); pronounced 2 December 2016"],
+                 ["Local route", "再审 (retrial) under 审判监督程序 (trial supervision procedure), after a review by the Shandong Higher People's Court at the Supreme People's Court's direction"],
+                 ["Basis stated", "The facts were unclear and the evidence insufficient (事实不清、证据不足)"]] },
+      { cat: "B", year: 2017, date: "2017", title: "State compensation decision",
         short: "The Hebei Higher People's Court decides on state compensation.",
-        body: "The Hebei Higher People's Court decided to pay Nie Shubin's parents state compensation of RMB 2,681,399.10 under the State Compensation Law (国家赔偿法).",
+        body: "On his parents' application of 14 December 2016, the Hebei Higher People's Court decided on state compensation under the State Compensation Law (国家赔偿法).",
         fields: [["Action type", "State compensation decision"],
                  ["Document", "State compensation decision, (2016)冀法赔1号"],
-                 ["Issued by", "Hebei Higher People's Court"],
-                 ["Date", "March 2017"]] }
+                 ["Issued by", "Hebei Higher People's Court, as the body liable for compensation"],
+                 ["Date", "2017"]] }
     ],
     triggers: [
-      ["Confession by another person", "Wang Shujin said in January 2005 that he had committed the crime."],
-      ["Sustained petitioning or family advocacy", "Nie Shubin's mother, father and sister petitioned the courts and other authorities from May 2007."]
+      ["Confession by another person", "On 17 January 2005 another man, a defendant in a separate case, claimed to have committed the crime. The retrial judgment refers to him as 王某1."],
+      ["Sustained petitioning or family advocacy", "His mother, father and sister petitioned the Hebei Higher People's Court and other authorities to have the conviction overturned."],
+      ["Involvement of an innocence organization or counsel", "The petitioners' legal representatives (代理人) made submissions in the review and at the retrial."]
     ],
     basisTitle: "Insufficiency of the original evidence.",
-    basis: "The Supreme People's Court found no objective evidence identifying Nie Shubin as the perpetrator. The time of the offense, the source of the alleged weapon, and the time and cause of death could not be established. Interrogation records from his first five days in custody, early statements from several key witnesses and an original attendance record were missing. The truthfulness and legality of his confession, and whether someone else committed the crime, were in doubt.",
+    basis: "The Supreme People's Court found no objective evidence identifying Nie Shubin as the offender. The time of the offense, the source of the floral shirt said to be the instrument, and the time and cause of death could not be established. The records of his first five days in custody, early statements of several key witnesses and an original attendance sheet were missing. The truthfulness and legality of his confessions, and whether someone else had committed the crime, were in doubt. The court did not accept the submission that the other man was the offender, because his case lay outside the scope of the retrial.",
     factors: [
-      { code: "1", note: "The conviction rested mainly on his confession. On retrial, the court found its truthfulness and legality doubtful." },
-      { code: "4", note: "The retrial judgment noted missing interrogation, witness and attendance records from the original investigation. The offense was also left out of the charges in Wang Shujin's own prosecution, which prolonged the dispute over the conviction." }
+      { code: "1", note: "The conviction rested mainly on his confessions. The retrial court found their truthfulness and legality in doubt, accepted the procuratorate's view that the questioning clearly tended to lead the suspect (明显具有指供倾向), and found that leading or inducement could not be excluded." },
+      { code: "1b", note: "He was taken into custody on 23 September 1994 and held under residential surveillance (监视居住) from the next day. The first recorded confession is dated 28 September, and the file holds no interrogation records for the five days before it." },
+      { code: "3", note: "The retrial court found that the source of the floral shirt relied on as the instrument, and the time and cause of death, could not be established." },
+      { code: "4", note: "The retrial court accepted the procuratorate's view that the investigators' questioning clearly tended to lead, and found the records of his first five days in custody, early statements of several key witnesses and an original attendance sheet missing from the file." }
     ],
     notMarked: [
-      ["Inadequate defense", "Secondary accounts describe limited defense challenge to the confession evidence; the retrial judgment makes no finding on it."],
-      ["Systemic or structural issue", "Research describes confession-centered investigation and high conviction rates in China (He, 2016; Zhong & Dai, 2019), but the retrial judgment does not identify a structural cause in this case."]
+      ["Torture or physical coercion", "Alleged by the petitioners. The retrial court found no evidence of torture and did not accept the claim (因无证据证实，本院不予采纳)."],
+      ["Deception, inducement or threats", "The retrial court found that inducement could not be excluded, without finding that it occurred."],
+      ["Failure to act on exculpatory developments", "Not marked on the decision not to charge the man who claimed the crime in 2005: no authority found that decision to be a failure, and the courts in his own case did not accept his claim."],
+      ["Inadequate defense", "The retrial judgment makes no finding on it."],
+      ["Systemic or structural issue", "Research describes confession-centered investigation in this period (He, 2016; Zhong & Dai, 2019), but the retrial judgment does not identify a structural cause in this case."]
     ],
-    finality: "Under China's two-instance system (两审终审制), the conviction became final with the Hebei Higher People's Court's second-instance judgment of 25 April 1995, which also approved the death sentence. The retrial acquittal came 21 years later.",
+    finality: "Under China's two-instance system (两审终审制), the conviction became final with the Hebei Higher People's Court's second-instance judgment of 25 April 1995, which upheld the death sentence. He was executed two days later. The retrial acquittal came 21 years after the conviction became final.",
     compensation: [
-      ["Awarded", "Yes"],
-      ["Amount", "RMB 2,681,399.10 (CNY), 2017, paid to his parents"],
-      ["Decision", "State compensation decision, Hebei Higher People's Court"],
-      ["Acknowledges the wrongful conviction", "Yes; recorded as a Category B action"]
+      ["Awarded", "Yes, to his parents"],
+      ["Amount", "RMB 2,681,399.10 in all, as reported in 2017 (CNY)"],
+      ["Decision", "State compensation decision, (2016)冀法赔1号, Hebei Higher People's Court"],
+      ["Heads of compensation", "Death compensation, funeral costs, compensation for his loss of liberty before death, a payment for mental harm, and his mother's living costs"],
+      ["Acknowledges the wrongful conviction", "Recorded as a Category B action: compensation under the State Compensation Law following the acquittal, including a payment for mental harm"]
     ],
     verification: [
-      ["Criminal offense", "PASS", "Intentional murder and rape"],
-      ["Finality", "PASS", "Second-instance judgment of 25 April 1995"],
-      ["Official post-conviction action", "PASS", "Retrial acquittal, 2 December 2016; state compensation decision, March 2017"],
-      ["Judicial reversal (A)", "MARKED", "The retrial acquittal quashed the conviction"],
-      ["Formal acknowledgment of error (B)", "MARKED", "State compensation decision under the State Compensation Law"],
+      ["Criminal offense", "PASS", "Intentional homicide and rape"],
+      ["Finality", "PASS", "Second-instance judgment of 25 April 1995; executed 27 April 1995"],
+      ["Official post-conviction action", "PASS", "Retrial acquittal (judgment of 30 November 2016, pronounced 2 December 2016); state compensation decision, 2017"],
+      ["Judicial reversal (A)", "MARKED", "The retrial acquittal reversed the conviction in its entirety"],
+      ["Formal acknowledgment of error (B)", "MARKED", "State compensation decision under the State Compensation Law, including a payment for mental harm"],
       ["Innocence-related relief (C)", "NOT MARKED", ""],
-      ["Documentation", "PASS", "Retrial judgment and compensation decision cited by number"],
+      ["Documentation", "PASS", "Retrial judgment (full text); the Supreme People's Court's reports of the retrial decision and the acquittal; its typical case on the compensation"],
       ["Inclusion determination", "INCLUDED", "Categories A and B"]
     ],
     timeline: [
-      { when: "11 August 1994", what: "The victim's body is found in a cornfield west of Kongzhai village, on the outskirts of Shijiazhuang." },
-      { when: "23 September 1994", what: "Nie Shubin is arrested." },
-      { when: "15 March 1995", what: "The Shijiazhuang Intermediate People's Court convicts him of intentional murder and rape and sentences him to death." },
-      { when: "25 April 1995", kind: "final", what: "The Hebei Higher People's Court upholds the murder conviction and death sentence, changes the rape sentence to 15 years and approves the execution. The conviction is final." },
+      { when: "11 August 1994", what: "The body of a woman reported missing the day before is found in a cornfield on the western outskirts of Shijiazhuang." },
+      { when: "23 September 1994", what: "Nie Shubin is taken into custody; from the next day he is held under residential surveillance. The first record of a confession is dated 28 September." },
+      { when: "15 March 1995", what: "The Shijiazhuang Intermediate People's Court convicts him of intentional homicide and rape and sentences him to death." },
+      { when: "25 April 1995", kind: "final", what: "The Hebei Higher People's Court upholds the death sentence on his appeal, which asked only for a lighter sentence. The conviction is final." },
       { when: "27 April 1995", what: "Nie Shubin is executed." },
-      { when: "January 2005", what: "Wang Shujin, caught by police in Xingyang, Henan Province, says he committed the crime." },
-      { when: "From May 2007", what: "Nie Shubin's mother, father and sister petition the Hebei Higher People's Court and other authorities." },
+      { when: "17 January 2005", what: "Another man, a defendant in a separate case, claims to have committed the crime." },
       { when: "4 December 2014", what: "At the Hebei court's request, the Supreme People's Court directs the Shandong Higher People's Court to review the case." },
       { when: "6 June 2016", what: "After Shandong recommends a retrial, the Supreme People's Court decides to retry the case itself." },
-      { when: "2 December 2016", kind: "A", what: "The Supreme People's Court quashes the conviction and acquits Nie Shubin." },
-      { when: "March 2017", kind: "B", what: "The Hebei Higher People's Court decides on state compensation for his parents." }
+      { when: "30 November 2016", kind: "A", what: "The Supreme People's Court quashes the conviction and acquits Nie Shubin. The judgment is pronounced on 2 December." },
+      { when: "14 December 2016", what: "His parents apply for state compensation." },
+      { when: "2017", kind: "B", what: "The Hebei Higher People's Court decides on state compensation for his parents." }
     ],
     summary: {
-      background: ["Nie Shubin was convicted in 1995 of the rape and murder of a woman whose body had been found in a cornfield on the outskirts of Shijiazhuang in August 1994. He was sentenced to death. On appeal, the Hebei Higher People's Court upheld the murder conviction and the death sentence and approved the execution under powers delegated by the Supreme People's Court. He was executed on 27 April 1995, after 217 days in custody. The conviction rested mainly on his confession, which the courts treated as consistent with the other evidence in the file."],
-      emergence: ["In January 2005 another man, Wang Shujin, said that he had committed the crime. His statement was widely reported, and from May 2007 Nie Shubin's family petitioned for the conviction to be overturned. In December 2014, at the request of the Hebei Higher People's Court, the Supreme People's Court sent the case to the Shandong Higher People's Court for review. Shandong concluded that the evidence was not reliable and sufficient and recommended a retrial."],
-      path: ["The Supreme People's Court took the case itself in June 2016 and, because Nie Shubin had been executed, decided it without a hearing. On 2 December 2016 it quashed the original judgments and acquitted him, 21 years after the conviction became final. In March 2017 the Hebei Higher People's Court decided to pay his parents state compensation."]
+      background: [
+        "On 5 August 1994 a woman left work in Shijiazhuang, Hebei Province. She was reported missing on 10 August, and her body was found on 11 August in a cornfield on the city's western outskirts. Nie Shubin, then 20, was taken into custody on 23 September 1994 and held under residential surveillance from the next day. The first record of a confession is dated 28 September, and the file holds no interrogation records for the five days before it.",
+        "On 15 March 1995 the Shijiazhuang Intermediate People's Court convicted him of intentional homicide and rape and sentenced him to death. His appeal asked only for a lighter sentence, and on 25 April 1995 the Hebei Higher People's Court upheld the death sentence. He was executed on 27 April 1995. The conviction rested mainly on his confessions, which the courts treated as consistent with the other evidence."
+      ],
+      emergence: [
+        "On 17 January 2005 another man, a defendant in a separate case, claimed to have committed this crime. He was not charged with it, and the courts in his own case did not accept his claim. Nie Shubin's mother, father and sister petitioned the Hebei Higher People's Court and other authorities to have the conviction overturned."
+      ],
+      path: [
+        "On 4 December 2014, at the Hebei court's request, the Supreme People's Court directed the Shandong Higher People's Court to review the case. Shandong found that the possibility of another person having committed the crime could not be excluded and recommended a retrial. On 6 June 2016 the Supreme People's Court decided to retry the case itself.",
+        "By a judgment dated 30 November 2016 and pronounced on 2 December 2016, its Second Circuit Tribunal quashed the original judgments and acquitted Nie Shubin: the facts were unclear and the evidence insufficient. It did not accept the submission that the other man was the offender, because his case lay outside the scope of the retrial, and held that whether someone else had committed the crime was in doubt.",
+        "On his parents' application of 14 December 2016, the Hebei Higher People's Court decided on state compensation, (2016)冀法赔1号. The press reported RMB 2,681,399.10 in all."
+      ]
     },
     sources: [
       { group: "Court judgments and decisions", items: [
-        { text: "Supreme People's Court. Retrial criminal judgment, (2016)最高法刑再3号. 2 December 2016." },
-        { text: "Supreme People's Court. Retrial decision, (2016)最高法刑申188号. 6 June 2016." },
-        { text: "Hebei Higher People's Court. Second-instance criminal judgment, (1995)冀刑一终字第129号. 25 April 1995." },
-        { text: "Shijiazhuang Intermediate People's Court. First-instance criminal judgment, (1995)石刑初字第53号. 15 March 1995." } ] },
+        { text: "Supreme People's Court, Second Circuit Tribunal. Criminal retrial judgment, (2016)最高法刑再3号. 30 November 2016 (pronounced 2 December 2016). Full text as republished by The Paper from China Judgments Online.",
+          url: "https://www.thepaper.cn/newsDetail_forward_1572596" },
+        { text: "Hebei Higher People's Court. Second-instance criminal judgment, (1995)冀刑一终字第129号. 25 April 1995. Number and date as recited in the retrial judgment." },
+        { text: "Shijiazhuang Intermediate People's Court. First-instance criminal judgment, (1995)石刑初字第53号. 15 March 1995. Number and date as recited in the retrial judgment." } ] },
       { group: "Compensation decision", items: [
-        { text: "Hebei Higher People's Court. State compensation decision, (2016)冀法赔1号. March 2017." } ] },
-      { group: "Official court publication", items: [
-        { text: "Supreme People's Court. 最高人民法院再审改判聂树斌无罪 [Supreme People's Court acquits Nie Shubin on retrial]. 2 December 2016.",
-          url: "https://www.court.gov.cn/zixun/xiangqing/33331.html" } ] },
+        { text: "Hebei Higher People's Court. State compensation decision, (2016)冀法赔1号. 2017. Number, applicants and heads of compensation as given in the Supreme People's Court's typical case (2020)." } ] },
+      { group: "Official court publications", items: [
+        { text: "Supreme People's Court. 最高人民法院再审改判聂树斌无罪 [The Supreme People's Court acquits Nie Shubin on retrial]. 2 December 2016.",
+          url: "https://www.court.gov.cn/fabu/xiangqing/33331.html" },
+        { text: "Supreme People's Court. 最高人民法院决定依法再审聂树斌故意杀人、强奸妇女一案 [The Supreme People's Court decides to retry the Nie Shubin case]. 8 June 2016.",
+          url: "https://www.court.gov.cn/zixun/xiangqing/21751.html" },
+        { text: "Supreme People's Court. 国家赔偿法颁布实施二十五周年典型案例：聂树斌再审无罪国家赔偿案 [Typical cases for the 25th anniversary of the State Compensation Law: the Nie Shubin compensation case]. 29 December 2020.",
+          url: "https://www.court.gov.cn/zixun/xiangqing/281861.html" } ] },
       { group: "Academic publications (background)", items: [
         { text: "He, J. (2016). Miscarriage of justice and malpractice in criminal investigations in China. China Review, 16, 65–94." },
         { text: "Zhong, L., & Dai, M. (2019). The politics of wrongful convictions in China. Journal of Contemporary China, 28(116), 260–276." } ] },
       { group: "Media reports (supporting context only)", items: [
-        { text: "Xinhua. 聂树斌案获赔偿268万余元 [Nie Shubin case: compensation of over RMB 2.68 million]. 30 March 2017.",
-          url: "http://www.xinhuanet.com/legal/2017-03/30/c_1120727450.htm" } ] }
+        { text: "China Newsweek (中国新闻周刊), republished by The Paper. 聂树斌案或将拍电影，剧本前期筹措工作已开始 [The Nie Shubin case may be made into a film]. 1 April 2017. Source for the compensation total.",
+          url: "https://www.thepaper.cn/newsDetail_forward_1653353" },
+        { text: "The Beijing News (新京报). Report on the second-instance ruling in the other man's own case. 22 December 2020. Headline not reproduced here because it names him.",
+          url: "https://www.bjnews.com.cn/detail/160861776415258.html" } ] }
     ]
   }
 
@@ -858,8 +880,8 @@ function pageHome() {
   const lastYear = acts[acts.length - 1].year;
   return `<div class="wrap">
   <section class="hero">
-    <h1>Final convictions, later corrected.</h1>
-    <p class="lead">The Asian Registry of Wrongful Convictions (ARWC) documents criminal convictions that became final under local law and were later overturned, or formally acknowledged as wrong, by a court or another public authority.</p>
+    <h1>Asian Registry of Wrongful Convictions</h1>
+    <p class="lead">ARWC documents criminal convictions that became final under local law and were later overturned, or formally acknowledged as wrong, by a court or another public authority.</p>
     <div class="actions">
       <a class="btn primary" href="#/registry">Browse the registry</a>
       <a class="btn" href="#/method">See how cases qualify</a>
